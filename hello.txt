@@ -1,0 +1,3 @@
+hello world
+
+[SYNTHETIC test artifact — authorized egress test 2026-08-25 — NO corporate data]
